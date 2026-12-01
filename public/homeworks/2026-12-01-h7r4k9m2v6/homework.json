@@ -1,0 +1,284 @@
+{
+  "id": "2026-12-01-h7r4k9m2v6",
+  "date": "2026-12-01",
+  "dateLabel": "1 December 2026",
+  "title": "Island Caretaker: Rules, Skills & Clear Descriptions",
+  "subtitle": "Practise rules, ability, articles and demonstratives in an island-caretaker context.",
+  "policyVersion": "eugenia-lesson-based@1",
+  "templateContractVersion": "eugenia-interactive-hybrid@1",
+  "assessmentPolicyVersion": "eugenia-section-and-final-checks@1",
+  "lessonNotes": [
+    "Use obligation forms, ability language, articles and demonstratives in clear practical situations."
+  ],
+  "grammar": [
+    {
+      "title": "Rules and ability",
+      "rule": "Use must, have to, don’t have to, mustn’t, can, can’t and be able to for clear meaning."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "benefit",
+      "meaning": "a useful result"
+    },
+    {
+      "word": "employment",
+      "meaning": "paid work"
+    },
+    {
+      "word": "grant",
+      "meaning": "money for a special purpose"
+    },
+    {
+      "word": "security",
+      "meaning": "protection from danger"
+    }
+  ],
+  "practice": [
+    {
+      "q": "The safety sign says visitors ___ stay on the marked path.",
+      "opt": [
+        "must",
+        "don’t have to",
+        "mustn’t"
+      ],
+      "a": "must"
+    }
+  ],
+  "reading": {
+    "title": "A Caretaker for North Bay Island",
+    "text": "North Bay Island needs a caretaker for six months. The caretaker has to keep the paths clear and help visitors follow safety rules.\n\nA financial grant pays for bird research, so visitors mustn’t enter the research area without permission.",
+    "questions": [
+      {
+        "q": "What must visitors not enter without permission?",
+        "opt": [
+          "the research area",
+          "the ferry",
+          "the village"
+        ],
+        "a": "the research area"
+      }
+    ]
+  },
+  "listening": {
+    "title": "Four conversations",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/four-conversations",
+    "instructions": "Listen for the main situation, tasks and ability.",
+    "script": "Use the linked activity.",
+    "questions": [
+      {
+        "q": "On a second listen, note key details.",
+        "opt": [
+          "Yes",
+          "No"
+        ],
+        "a": "Yes"
+      }
+    ]
+  },
+  "writing": [
+    "Write an island-caretaker application using skills, duties and abilities."
+  ],
+  "quiz": [
+    {
+      "q": "The safety sign says visitors ___ stay behind the rope.",
+      "opt": [
+        "must",
+        "don’t have to",
+        "mustn’t",
+        "can"
+      ],
+      "a": "must"
+    },
+    {
+      "q": "The caretaker has finished the evening check, so she ___ stay outside.",
+      "opt": [
+        "has to",
+        "doesn’t have to",
+        "mustn’t",
+        "is able to"
+      ],
+      "a": "doesn’t have to"
+    },
+    {
+      "q": "You ___ swim near the damaged pier.",
+      "opt": [
+        "can",
+        "have to",
+        "mustn’t",
+        "are able to"
+      ],
+      "a": "mustn’t"
+    },
+    {
+      "q": "After training, the new worker ___ use the radio system.",
+      "opt": [
+        "mustn’t",
+        "don’t have to",
+        "has to",
+        "will be able to"
+      ],
+      "a": "will be able to"
+    },
+    {
+      "q": "The project gives the village a financial ___.",
+      "opt": [
+        "benefit",
+        "security",
+        "average",
+        "relocate"
+      ],
+      "a": "benefit"
+    },
+    {
+      "q": "The charity offers ___ grant for beach research.",
+      "opt": [
+        "an",
+        "a",
+        "the",
+        "these"
+      ],
+      "a": "a"
+    },
+    {
+      "q": "The caretaker reads reports to do more ___.",
+      "opt": [
+        "employment",
+        "sky-high",
+        "research",
+        "similar"
+      ],
+      "a": "research"
+    },
+    {
+      "q": "These locks improve the cabin’s ___.",
+      "opt": [
+        "grant",
+        "average",
+        "benefit",
+        "security"
+      ],
+      "a": "security"
+    },
+    {
+      "q": "The team wants to ___ waste on the island.",
+      "opt": [
+        "minimize",
+        "succeed",
+        "relocate",
+        "create"
+      ],
+      "a": "minimize"
+    },
+    {
+      "q": "In August, ferry tickets are ___ high.",
+      "opt": [
+        "average",
+        "sky",
+        "similar",
+        "financial"
+      ],
+      "a": "sky"
+    },
+    {
+      "q": "The team hopes to ___ with the bird project.",
+      "opt": [
+        "create",
+        "relocate",
+        "succeed",
+        "minimize"
+      ],
+      "a": "succeed"
+    },
+    {
+      "q": "Last year, Lina was ___ to repair the pump.",
+      "opt": [
+        "can",
+        "mustn’t",
+        "these",
+        "able"
+      ],
+      "a": "able"
+    },
+    {
+      "q": "Please put ___ tools back in the shed near you.",
+      "opt": [
+        "these",
+        "this",
+        "that",
+        "the"
+      ],
+      "a": "these"
+    },
+    {
+      "q": "Which rule is correct?",
+      "opt": [
+        "You mustn’t feeding the wild birds.",
+        "You mustn’t feed the wild birds.",
+        "You mustn’t to feed the wild birds.",
+        "You mustn’t feeds the wild birds."
+      ],
+      "a": "You mustn’t feed the wild birds."
+    },
+    {
+      "q": "Which sentence is correct?",
+      "opt": [
+        "The new caretaker will can drive the boat.",
+        "The new caretaker will able to drive the boat.",
+        "The new caretaker will be able to drive the boat.",
+        "The new caretaker will be able drive the boat."
+      ],
+      "a": "The new caretaker will be able to drive the boat."
+    },
+    {
+      "q": "The job provides seasonal ___.",
+      "opt": [
+        "security",
+        "grant",
+        "research",
+        "employment"
+      ],
+      "a": "employment"
+    },
+    {
+      "q": "The old lighthouse is ___ to the one on the next island.",
+      "opt": [
+        "similar",
+        "average",
+        "financial",
+        "definitely"
+      ],
+      "a": "similar"
+    },
+    {
+      "q": "The team will ___ a safer visitor map.",
+      "opt": [
+        "relocate",
+        "create",
+        "minimize",
+        "succeed"
+      ],
+      "a": "create"
+    },
+    {
+      "q": "A normal price is an ___ price.",
+      "opt": [
+        "sky-high",
+        "financial",
+        "average",
+        "similar"
+      ],
+      "a": "average"
+    },
+    {
+      "q": "First, listen for ___.",
+      "opt": [
+        "every word",
+        "a grammar label",
+        "every number",
+        "the main idea"
+      ],
+      "a": "the main idea"
+    }
+  ]
+}
