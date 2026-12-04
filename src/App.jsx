@@ -1026,7 +1026,7 @@ export default function App() {
     }
   };
 
-  if (homeworkVersion === 'homework20') return <Homework20261201 />;
+  if (homeworkVersion === 'homework20') return <Homework20261201 onSelectArchive={(version) => { setHomeworkVersion(version); window.scrollTo({top:0}); }} />;
   if (homeworkVersion === 'homework19') return <Homework20261124 darkMode={darkMode} toggleDarkMode={toggleDarkMode} onOpenPrevious={() => { setHomeworkVersion('homework18'); window.scrollTo({top:0}); }} />;
   if (homeworkVersion === 'homework18') {
     return <Homework20261120 darkMode={darkMode} toggleDarkMode={toggleDarkMode} onOpenPrevious={() => { setHomeworkVersion('homework17'); window.scrollTo({top:0}); }} />;

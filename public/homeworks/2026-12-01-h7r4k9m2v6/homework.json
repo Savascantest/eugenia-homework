@@ -61,9 +61,9 @@
     ]
   },
   "listening": {
-    "title": "Four conversations",
-    "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/four-conversations",
-    "instructions": "Listen for the main situation, tasks and ability.",
+    "title": "A morning briefing",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/a-morning-briefing",
+    "instructions": "Listen for tasks, times and instructions in a fresh workplace situation.",
     "script": "Use the linked activity.",
     "questions": [
       {
@@ -279,6 +279,38 @@
         "the main idea"
       ],
       "a": "the main idea"
+    }
+  ],
+  "readings": [
+    {
+      "title": "A Caretaker for North Bay Island",
+      "text": "North Bay Island needs a caretaker for six months. The caretaker has to keep the paths clear and help visitors follow safety rules.\n\nA financial grant pays for bird research, so visitors mustn’t enter the research area without permission.",
+      "questions": [
+        {
+          "q": "What must visitors not enter without permission?",
+          "opt": [
+            "the research area",
+            "the ferry",
+            "the village"
+          ],
+          "a": "the research area"
+        }
+      ]
+    },
+    {
+      "title": "Choosing a Seasonal Move",
+      "text": "Mila has an offer for seasonal employment on a small island. Before she decides, she does research about the island, the ferry timetable and the average cost of food.\n\nMila wants to minimize financial risk. She can relocate, but she does not have to decide immediately. If the conditions are right, she will definitely accept the offer.",
+      "questions": [
+        {
+          "q": "What does Mila want to minimize?",
+          "opt": [
+            "financial risk",
+            "her skills",
+            "the housing benefit"
+          ],
+          "a": "financial risk"
+        }
+      ]
     }
   ]
 }
