@@ -19,6 +19,7 @@ import Homework20261120 from './Homework20261120';
 import Homework20261124 from './Homework20261124';
 import Homework20261201 from './Homework20261201';
 import Homework20261204 from './Homework20261204';
+import Homework20261218 from './Homework20261218';
 import { 
   BookOpen, PenTool, Headphones, Star, 
   CheckCircle, ArrowLeft, Eye, EyeOff, Volume2, AlertCircle,
@@ -946,7 +947,7 @@ const SECTION_COLOR_CLASSES = {
 // --- MAIN APP ---
 
 export default function App() {
-  const [homeworkVersion, setHomeworkVersion] = useState('homework21');
+  const [homeworkVersion, setHomeworkVersion] = useState('homework22');
   const [currentSection, setCurrentSection] = useState('DASHBOARD'); // DASHBOARD, grammar, vocabulary, reading, listening, quiz
   const [progress, setProgress] = useState({ grammar: false, vocabulary: false, reading: false, listening: false, quizScore: null });
   const [mistakes, setMistakes] = useState({});
@@ -1027,6 +1028,7 @@ export default function App() {
     }
   };
 
+  if (homeworkVersion === 'homework22') return <Homework20261218 onSelectArchive={(version) => { setHomeworkVersion(version); window.scrollTo({top:0}); }} />;
   if (homeworkVersion === 'homework21') return <Homework20261204 onSelectArchive={(version) => { setHomeworkVersion(version); window.scrollTo({top:0}); }} />;
   if (homeworkVersion === 'homework20') return <Homework20261201 onSelectArchive={(version) => { setHomeworkVersion(version); window.scrollTo({top:0}); }} />;
   if (homeworkVersion === 'homework19') return <Homework20261124 darkMode={darkMode} toggleDarkMode={toggleDarkMode} onOpenPrevious={() => { setHomeworkVersion('homework18'); window.scrollTo({top:0}); }} />;
