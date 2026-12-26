@@ -134,9 +134,10 @@ test('existing archive and hybrid BrowserProgress implementation remain present'
     readFile(new URL('../src/App.jsx', import.meta.url), 'utf8'),
     readFile(new URL('../src/Homework20261124.jsx', import.meta.url), 'utf8'),
   ]);
-  assert.equal(JSON.parse(index).length, 22);
+  assert.equal(JSON.parse(index).length, 23);
   assert.match(app, /eugenia_homework_v1_progress/);
   assert.match(component, /20261124_work_conditions_19/);
   assert.match(app, /Homework20261201/);
   assert.match(app, /Homework20261218/);
+  assert.match(app, /Homework20261226/);
 });
